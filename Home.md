@@ -2,7 +2,7 @@ Welcome to the GoRODS wiki!
 
 ### Functionality Excluded (icommand equivalent)
 
-Below is a list of icommand functionality that has yet to be implemented in GoRODS. If you find any of these missing features important, please let me know (features already in the pipeline are highlighted in bold).
+Below is a list of icommand functionality that has yet to be implemented in GoRODS. If you find any of these missing features important, please let me know (features already in the development pipeline are highlighted in bold).
 
 Standard User Functionality Excluded:
 
