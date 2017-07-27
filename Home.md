@@ -7,7 +7,7 @@ Below is a list of icommand functionality that has yet to be implemented in GoRO
 Standard User Functionality Excluded:
 
 * iquota
-* ireg
+* **ireg***
 * ibun
 * idbug
 * ifsck
@@ -21,9 +21,9 @@ Standard User Functionality Excluded:
 * iqdel
 * iqmod
 * iqstat
-* irmtrash
+* **irmtrash***
 * irsync - Useful, but more for CLI interface. Don’t see use case in web app, irepl handles iRODS -> iRODS
-* **irule**
+* **irule***
 * iscan
 * isysmeta
 * izonereport
@@ -52,6 +52,6 @@ Admin Functionality Excluded (iadmin):
 
 Misc Functionality Excluded
 
-* **Ticket creation** (usage is supported)
+* **Ticket creation*** (usage is supported)
 
 
