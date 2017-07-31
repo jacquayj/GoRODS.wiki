@@ -7,7 +7,6 @@ Below is a list of icommand functionality that has yet to be implemented in GoRO
 Standard User Functionality Excluded:
 
 * iquota
-* **ireg***
 * ibun
 * idbug
 * ifsck
